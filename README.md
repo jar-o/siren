@@ -40,6 +40,7 @@ api-secret-yo
 
 Secret names: upper-case letters, digits and `_`, starting with a letter, matching the Doppler convention.
 
+![screen](./aux/screen.png)
 
 ## Keys and passwords
 
